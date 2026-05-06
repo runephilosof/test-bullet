@@ -2,8 +2,8 @@
 
 one:
   name: MyString
-  post_id: 1
+  post: one
 
 two:
   name: MyString
-  post_id: 1
+  post: one

@@ -8,6 +8,7 @@ class PostsController < ApplicationController
 
   # GET /posts/1 or /posts/1.json
   def show
+    @comment_names = Post.comment_names
   end
 
   # GET /posts/new
