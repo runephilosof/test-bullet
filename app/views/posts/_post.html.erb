@@ -3,5 +3,8 @@
     <strong>Name:</strong>
     <%= post.name %>
   </div>
+  <div>
+    <%= post.comments.map(&:name) %>
+  </div>
 
 </div>
